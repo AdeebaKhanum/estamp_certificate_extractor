@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local databases & logs (confidential / runtime data)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+streamlit.log
+
+# Secrets / environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Temporary browser/profiling/debug artifacts
+_eh_prof*/
+.freebuff/
+_shot_hero.png
+_sphere_check.png
+_t1.png
+_t2.png
+_pdf_text.txt
+test_*.png
+*.bak_*
